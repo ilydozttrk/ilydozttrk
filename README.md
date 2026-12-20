@@ -10,7 +10,7 @@
   <a href="https://github.com/ilydozttrk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repos-light.svg"><img src="./assets/btn-repos-dark.svg" alt="GitHub repositories" width="31%"></picture></a>
 </p>
 
-> *been in a rabbit hole for a while* — local LLMs that answer with sources, CNNs that read the fog, and static analyzers that follow untrusted input all the way to the sink.
+> *been in a rabbit hole for a while* — tracing untrusted input to the sink, teaching models to see through the fog, and digging through data until it starts to talk.
 
 ## ◈ Featured work
 
