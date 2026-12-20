@@ -74,10 +74,10 @@
 <!-- RECENT:START -->
 | Repo | What it is | Last push |
 |:--|:--|--:|
-| [`Python-and-AI-Training`](https://github.com/ilydozttrk/Python-and-AI-Training) | AI/LLM training notebooks: Jupyter basics and a Titanic EDA. | 21h ago |
-| [`kutuphane-masa-takip-sistemi`](https://github.com/ilydozttrk/kutuphane-masa-takip-sistemi) | Library desk tracking system. | 6mo ago |
-| [`Web-Workers-Big-Data-Isleme`](https://github.com/ilydozttrk/Web-Workers-Big-Data-Isleme) | Analyze 100k+ row CSVs in the browser with Web Workers. | 6mo ago |
-| [`akilli-etkinlik-katilim-sistemi`](https://github.com/ilydozttrk/akilli-etkinlik-katilim-sistemi) | — | 7mo ago |
+| [`Python-and-AI-Training`](https://github.com/ilydozttrk/Python-and-AI-Training) | AI/LLM training practice tasks: Jupyter basics and Titanic EDA | 21h ago |
+| [`kutuphane-masa-takip-sistemi`](https://github.com/ilydozttrk/kutuphane-masa-takip-sistemi) | Kütüphane Masa Takip Sistemi, kütüphane ve okuma salonlarında çalışma masalarının kullanım durumunu dijital olarak takip etmek amacıyla geliştirilmiş bir yazılım projesidir. | 6mo ago |
+| [`Web-Workers-Big-Data-Isleme`](https://github.com/ilydozttrk/Web-Workers-Big-Data-Isleme) | High-performance web app that analyzes 100K+ rows of CSV data directly in the browser using Web Workers without freezing the UI. Built with Vanilla JS & Chart.js. | 6mo ago |
+| [`akilli-etkinlik-katilim-sistemi`](https://github.com/ilydozttrk/akilli-etkinlik-katilim-sistemi) | Akıllı Etkinlik Katılım Sistemi, modern C# ve .NET 9.0 teknolojileri kullanılarak geliştirilmiş konsol tabanlı bir etkinlik yönetim uygulamasıdır. | 7mo ago |
 | [`MakineOgrenmesiProjesi`](https://github.com/ilydozttrk/MakineOgrenmesiProjesi) | — | 7mo ago |
 <!-- RECENT:END -->
 
@@ -87,7 +87,9 @@
 ### ✎ Latest writing
 
 <!-- MEDIUM:START -->
-- Latest posts: [medium.com/@ilydoztrk6](https://medium.com/@ilydoztrk6)
+- [Embeddings Explained: How AI Understands Meaning](https://medium.com/@ilydoztrk6/embeddings-explained-how-ai-understands-meaning-71e4108fc756) <sub>Jul 2026</sub>
+- [Getting Started with Microsoft Foundry Local: Running AI Models Without the Cloud](https://medium.com/@ilydoztrk6/getting-started-with-microsoft-foundry-local-running-ai-models-without-the-cloud-2932630e17ad) <sub>Jul 2026</sub>
+- [Why I’m Building an Offline RAG AI Assistant with Microsoft Foundry Local](https://medium.com/@ilydoztrk6/why-im-building-an-offline-rag-ai-assistant-with-microsoft-foundry-local-255b5018ed4a) <sub>Jul 2026</sub>
 <!-- MEDIUM:END -->
 
 ### ◐ Right now
@@ -110,6 +112,6 @@
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>auto-refreshed 20 Dec 2026, 12:27 UTC</sub>
+<sub>auto-refreshed 20 Dec 2026, 12:46 UTC</sub>
 <!-- UPDATED:END -->
 </p>

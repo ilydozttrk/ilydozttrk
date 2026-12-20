@@ -19,8 +19,9 @@
 <rect x="104.9" y="166" width="56" height="24" rx="12" fill="#1A1533" stroke="#34D399" stroke-opacity=".35"/><text x="133" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">React</text>
 <rect x="168.4" y="166" width="35" height="24" rx="12" fill="#1A1533" stroke="#34D399" stroke-opacity=".35"/><text x="186" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">ML</text>
 <rect x="211.8" y="166" width="76" height="24" rx="12" fill="#1A1533" stroke="#34D399" stroke-opacity=".35"/><text x="250" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">Phishing</text>
-<text x="28" y="216" class="s" font-size="12" fill="#9C96B8">★ 0</text>
-<text x="78" y="216" class="s" font-size="12" fill="#9C96B8">updated 7mo ago</text>
+<circle cx="33" cy="212" r="5" fill="#F1E05A"/><text x="44" y="216" class="s" font-size="12" fill="#9C96B8">JavaScript</text>
+<text x="128" y="216" class="s" font-size="12" fill="#9C96B8">★ 0</text>
+<text x="178" y="216" class="s" font-size="12" fill="#9C96B8">updated 7mo ago</text>
 <text x="562" y="216" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#34D399">view repo →</text>
 </g><rect x=".75" y=".75" width="588.5" height="234.5" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
 </svg>
