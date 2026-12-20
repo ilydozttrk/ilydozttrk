@@ -238,6 +238,13 @@ def load_medium(limit: int = 3) -> list[dict]:
     return posts[:limit]
 
 
+def day(iso: str | None) -> str:
+    """Absolute date, so the table never goes stale between refreshes."""
+    if not iso:
+        return "—"
+    return datetime.fromisoformat(iso.replace("Z", "+00:00")).strftime("%d %b %Y")
+
+
 def ago(iso: str | None) -> str:
     if not iso:
         return "—"
@@ -592,14 +599,13 @@ def replace_block(text: str, key: str, body: str) -> str:
 def update_readme(gh: dict, posts: list[dict]) -> None:
     path = ROOT / "README.md"
     text = path.read_text(encoding="utf-8")
-    featured = {p["repo"] for p in FEATURED}
     rows = []
-    for r in [r for r in gh["repos"] if r["name"] not in featured][:5]:
+    for r in gh["repos"][:6]:
         desc = (r.get("description") or "").strip() or "—"
         if len(desc) > 70:
             desc = desc[:70].rsplit(" ", 1)[0].rstrip(",.;:") + "…"
         url = r.get("html_url") or f"https://github.com/{USER}/{r['name']}"
-        rows.append(f"| [`{r['name']}`]({url}) | {desc} | {ago(r.get('pushed_at'))} |")
+        rows.append(f"| [`{r['name']}`]({url}) | {desc} | {day(r.get('pushed_at'))} |")
     table = "| Repo | What it is | Last push |\n|:--|:--|--:|\n" + "\n".join(rows)
     text = replace_block(text, "RECENT", table)
     if posts:
