@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" alt="İlayda Öztürk: Local AI & RAG, computer vision and application security. Animated terminal introduction beside an ASCII raven falling down a rabbit hole." width="100%">
+  <img src="./assets/hero-dark.svg" alt="İlayda Öztürk: computer engineer focused on cybersecurity, artificial intelligence and data science. Animated terminal introduction beside an ASCII raven falling down a rabbit hole." width="100%">
 </picture>
 
 <p align="center">

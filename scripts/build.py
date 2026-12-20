@@ -33,10 +33,10 @@ NOW = datetime.now(timezone.utc)
 # --------------------------------------------------------------------------- #
 NAME = "İlayda Öztürk"
 ROLES = [
-    "Local AI & RAG Developer",
-    "Computer Vision Researcher",
-    "Application Security Builder",
-    "Computer Engineering Student",
+    "Computer Engineer",
+    "Cybersecurity",
+    "Artificial Intelligence",
+    "Data Science",
 ]
 FOCUS = "Cybersecurity · Artificial Intelligence · Data Science"
 
