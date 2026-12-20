@@ -70,7 +70,7 @@
 <!-- RECENT:START -->
 | Repo | What it is | Last push |
 |:--|:--|--:|
-| [`Python-and-AI-Training`](https://github.com/ilydozttrk/Python-and-AI-Training) | AI/LLM training practice tasks: Jupyter basics and Titanic EDA | 21h ago |
+| [`Python-and-AI-Training`](https://github.com/ilydozttrk/Python-and-AI-Training) | AI/LLM training practice tasks: Jupyter basics and Titanic EDA | 22h ago |
 | [`kutuphane-masa-takip-sistemi`](https://github.com/ilydozttrk/kutuphane-masa-takip-sistemi) | Kütüphane Masa Takip Sistemi, kütüphane ve okuma salonlarında çalışma… | 6mo ago |
 | [`Web-Workers-Big-Data-Isleme`](https://github.com/ilydozttrk/Web-Workers-Big-Data-Isleme) | High-performance web app that analyzes 100K+ rows of CSV data… | 6mo ago |
 | [`akilli-etkinlik-katilim-sistemi`](https://github.com/ilydozttrk/akilli-etkinlik-katilim-sistemi) | Akıllı Etkinlik Katılım Sistemi, modern C# ve .NET 9.0 teknolojileri… | 7mo ago |
@@ -112,6 +112,6 @@
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>auto-refreshed 20 Dec 2026, 12:54 UTC</sub>
+<sub>auto-refreshed 20 Dec 2026, 13:28 UTC</sub>
 <!-- UPDATED:END -->
 </p>
