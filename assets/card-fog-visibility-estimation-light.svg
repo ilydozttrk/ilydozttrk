@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 236" width="590" height="236" role="img" aria-label="Fog Visibility Estimation: Estimating visibility distance from foggy images with transfer learning. VGG16 vs ResNet50, CBAM &amp; SE attention, Flask demo."><title>Fog Visibility Estimation: Estimating visibility distance from foggy images with transfer learning. VGG16 vs ResNet50, CBAM &amp; SE attention, Flask demo.</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1EDFF"/></linearGradient>
+<radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#7C3AED" stop-opacity=".22"/><stop offset=".6" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C3AED" stop-opacity="0"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+<clipPath id="f"><rect x="1" y="1" width="588" height="234" rx="20"/></clipPath>
+<style>.s{font-family:Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif} .m{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
+</defs>
+<g clip-path="url(#f)">
+<rect width="590" height="236" fill="url(#g)"/>
+<rect width="590" height="236" fill="url(#r)"><animate attributeName="opacity" values=".6;1;.6" dur="8s" repeatCount="indefinite"/></rect>
+<rect x="-200" y="0" width="200" height="2" fill="url(#line)"><animate attributeName="x" values="-200;590" dur="4.5s" begin="1.8s" repeatCount="indefinite"/></rect>
+<g transform="translate(528 58)"><circle r="26" fill="none" stroke="#7C3AED" stroke-opacity=".35" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/></circle><circle r="3" fill="#7C3AED" transform="translate(26 0)"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7s" repeatCount="indefinite" additive="sum"/></circle><text y="9" text-anchor="middle" class="s" font-size="26" fill="#7C3AED">◐</text></g>
+<text x="28" y="44" class="m" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#7C3AED">TÜBİTAK 2209-A / CV</text>
+<text x="28" y="78" class="s" font-size="25" font-weight="800" letter-spacing="-.5" fill="#1E1B3A">Fog Visibility Estimation</text>
+<text x="28" y="108" class="s" font-size="13.5" fill="#5F5A7D">Estimating visibility distance from foggy images with transfer</text>
+<text x="28" y="128" class="s" font-size="13.5" fill="#5F5A7D">learning. VGG16 vs ResNet50, CBAM &amp; SE attention, Flask demo.</text>
+<rect x="28" y="166" width="42" height="24" rx="12" fill="#F3F0FF" stroke="#7C3AED" stroke-opacity=".35"/><text x="49" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#1E1B3A">CNN</text>
+<rect x="78.1" y="166" width="136" height="24" rx="12" fill="#F3F0FF" stroke="#7C3AED" stroke-opacity=".35"/><text x="146" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#1E1B3A">Transfer learning</text>
+<rect x="222.0" y="166" width="82" height="24" rx="12" fill="#F3F0FF" stroke="#7C3AED" stroke-opacity=".35"/><text x="263" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#1E1B3A">Attention</text>
+<rect x="312.3" y="166" width="56" height="24" rx="12" fill="#F3F0FF" stroke="#7C3AED" stroke-opacity=".35"/><text x="340" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#1E1B3A">Flask</text>
+<text x="28" y="216" class="s" font-size="12" fill="#5F5A7D">★ 0</text>
+<text x="78" y="216" class="s" font-size="12" fill="#5F5A7D">updated 5d ago</text>
+<text x="562" y="216" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#7C3AED">view repo →</text>
+</g><rect x=".75" y=".75" width="588.5" height="234.5" rx="20" fill="none" stroke="#2E1065" stroke-opacity=".10"/>
+</svg>
