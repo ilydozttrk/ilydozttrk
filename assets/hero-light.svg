@@ -150,7 +150,7 @@
 <text x="420" y="56" text-anchor="end" class="mono" font-size="10" fill="#A19CBB">depth: ∞</text>
 <text x="50" y="474" class="lbl">REPOS</text><text x="50" y="498" class="num">17</text>
 <text x="180" y="474" class="lbl">LAST PUSH</text><text x="180" y="498" class="num">21h ago</text>
-<text x="310" y="474" class="lbl">STARS</text><text x="310" y="498" class="num">0</text>
+<text x="310" y="474" class="lbl">COMMITS</text><text x="310" y="498" class="num">392</text>
 <line x1="50" y1="448" x2="418" y2="448" stroke="#2E1065" stroke-opacity=".10"/>
 <text x="476" y="78" class="mono" font-size="12" letter-spacing="3" fill="#5F5A7D" opacity="0">HI, I'M<animate attributeName="opacity" from="0" to="1" begin="0.20s" dur="0.35s" fill="freeze"/></text>
 <text x="474" y="134" class="sans" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#1E1B3A" opacity="0">İlayda Öztürk<animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur=".6s" begin=".45s" fill="freeze"/></text>
@@ -168,11 +168,11 @@
 <text x="500" y="300" class="t cm" opacity="0">İlayda Öztürk · Computer Engineering · Türkiye<animate attributeName="opacity" from="0" to="1" begin="2.27s" dur="0.2s" fill="freeze"/></text>
 <text x="500" y="329" class="t p" opacity="0">❯<animate attributeName="opacity" from="0" to="1" begin="2.74s" dur="0.05s" fill="freeze"/></text>
 <text x="520" y="329" class="t k" clip-path="url(#c1)">cat focus.txt</text>
-<text x="500" y="353" class="t v" opacity="0">Local AI · RAG · Computer Vision · AppSec · Data<animate attributeName="opacity" from="0" to="1" begin="3.73s" dur="0.2s" fill="freeze"/></text>
+<text x="500" y="353" class="t v" opacity="0">Cybersecurity · Artificial Intelligence · Data Science<animate attributeName="opacity" from="0" to="1" begin="3.73s" dur="0.2s" fill="freeze"/></text>
 <text x="500" y="382" class="t p" opacity="0">❯<animate attributeName="opacity" from="0" to="1" begin="4.20s" dur="0.05s" fill="freeze"/></text>
 <text x="520" y="382" class="t k" clip-path="url(#c2)">git log -1 --format=%r</text>
 <text x="500" y="406" class="t g" opacity="0">⎇ Python-and-AI-Training  ·  21h ago<animate attributeName="opacity" from="0" to="1" begin="5.60s" dur="0.2s" fill="freeze"/></text>
-<text x="500" y="427" class="t o" opacity="0">  AI/LLM training practice tasks: Jupyter basics and Titanic EDA<animate attributeName="opacity" from="0" to="1" begin="5.72s" dur="0.2s" fill="freeze"/></text>
+<text x="500" y="427" class="t o" opacity="0">  AI/LLM training notebooks: Jupyter basics and a Titanic EDA.<animate attributeName="opacity" from="0" to="1" begin="5.72s" dur="0.2s" fill="freeze"/></text>
 <text x="500" y="456" class="t p" opacity="0">❯<animate attributeName="opacity" from="0" to="1" begin="6.19s" dur="0.05s" fill="freeze"/></text>
 <text x="520" y="456" class="t k" clip-path="url(#c3)">./follow --white-rabbit</text>
 <text x="500" y="480" class="t o" opacity="0">falling… <animate attributeName="opacity" from="0" to="1" begin="7.64s" dur="0.2s" fill="freeze"/></text>

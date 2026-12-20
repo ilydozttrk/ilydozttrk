@@ -38,7 +38,7 @@ ROLES = [
     "Application Security Builder",
     "Computer Engineering Student",
 ]
-FOCUS = "Local AI · RAG · Computer Vision · AppSec · Data"
+FOCUS = "Cybersecurity · Artificial Intelligence · Data Science"
 
 FEATURED = [
     {
@@ -165,7 +165,16 @@ def load_github() -> dict:
     repos.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
     raw_user = fetch(f"https://api.github.com/users/{USER}") if live else None
     user = json.loads(raw_user) if raw_user else {}
-    return {"repos": repos, "user": user, "live": live}
+    return {"repos": repos, "user": user, "live": live, "commits": count_commits()}
+
+
+def count_commits() -> int | None:
+    """Public commits authored by USER, via the commit search API."""
+    raw = fetch(f"https://api.github.com/search/commits?q=author:{USER}&per_page=1")
+    try:
+        return int(json.loads(raw)["total_count"]) if raw else None
+    except (ValueError, KeyError, TypeError):
+        return None
 
 
 def load_medium(limit: int = 3) -> list[dict]:
@@ -261,8 +270,6 @@ def build_hero(theme: str, gh: dict) -> str:
     latest = repos[0] if repos else {"name": "—", "pushed_at": None}
     user = gh["user"]
     n_repos = user.get("public_repos") or len(repos) + 1
-    stars = sum(r.get("stargazers_count", 0) for r in repos)
-    years = max(1, NOW.year - 2025 + (1 if NOW.month >= 10 else 0))
 
     o = [svg_open(W, H, f"{NAME}: animated profile header")]
     o.append(f"""<defs>
@@ -331,9 +338,9 @@ def build_hero(theme: str, gh: dict) -> str:
     o.append(f'<g class="mono"><circle cx="50" cy="52" r="4.5" fill="#FB7185"/><circle cx="66" cy="52" r="4.5" fill="#FBBF24"/><circle cx="82" cy="52" r="4.5" fill="#34D399"/>'
              f'<text x="100" y="56" font-size="10.5" letter-spacing="1.4" fill="{c["muted"]}">RABBIT_HOLE.ASCII</text></g>')
     o.append(f'<text x="420" y="56" text-anchor="end" class="mono" font-size="10" fill="{c["faint"]}">depth: ∞</text>')
-    stats = [("REPOS", str(n_repos)), ("LAST PUSH", ago(latest.get("pushed_at"))), ("STARS", str(stars))]
-    if not gh["live"]:
-        stats[2] = ("ON GITHUB", f"{years}y+")
+    commits = gh.get("commits")
+    stats = [("REPOS", str(n_repos)), ("LAST PUSH", ago(latest.get("pushed_at"))),
+             ("COMMITS", f"{commits:,}" if commits is not None else "—")]
     sx = 50
     for i, (k, v) in enumerate(stats):
         x = sx + i * 130
@@ -496,6 +503,39 @@ def build_marquee(theme: str) -> str:
     return "\n".join(o)
 
 
+
+# --------------------------------------------------------------------------- #
+# Link buttons (LinkedIn / Medium / Repos)
+# --------------------------------------------------------------------------- #
+def _icon(kind: str, c: dict, acc: str) -> str:
+    if kind == "linkedin":
+        return (f'<rect x="-13" y="-13" width="26" height="26" rx="6" fill="{acc}"/>'
+                f'<text y="6" text-anchor="middle" font-family="{SANS}" font-size="15" font-weight="800" fill="#FFFFFF">in</text>')
+    if kind == "medium":
+        return (f'<ellipse cx="-6" cy="0" rx="7.5" ry="8" fill="{acc}"/><ellipse cx="6" cy="0" rx="3.6" ry="7.5" fill="{acc}"/>'
+                f'<ellipse cx="11.5" cy="0" rx="1.4" ry="6.8" fill="{acc}"/>')
+    return (f'<path d="M-6 -7 L-13 0 L-6 7 M6 -7 L13 0 L6 7 M2.5 -10 L-2.5 10" fill="none" stroke="{acc}" '
+            f'stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def build_button(theme: str, kind: str, kicker: str, value: str, accent: str, idx: int) -> str:
+    c = THEMES[theme]
+    acc = c[accent]
+    W, H = 300, 64
+    o = [svg_open(W, H, f"{kicker}: {value}")]
+    o.append(f'''<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c['panel']}"/><stop offset="1" stop-color="{c['bg1']}"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="{acc}" stop-opacity="0"/><stop offset=".5" stop-color="{acc}" stop-opacity=".22"/><stop offset="1" stop-color="{acc}" stop-opacity="0"/></linearGradient>
+<clipPath id="f"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="16"/></clipPath></defs>
+<g clip-path="url(#f)"><rect width="{W}" height="{H}" fill="url(#g)"/>
+<rect x="-120" y="0" width="120" height="{H}" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-160;{W + 60}" dur="5s" begin="{idx * 1.2}s" repeatCount="indefinite"/></rect>
+<circle cx="34" cy="32" r="22" fill="{acc}" fill-opacity=".12"/>
+<g transform="translate(34 32)">{_icon(kind, c, acc)}</g>
+<text x="68" y="27" font-family="{MONO}" font-size="10" font-weight="700" letter-spacing="1.6" fill="{acc}">{esc(kicker)}</text>
+<text x="68" y="47" font-family="{SANS}" font-size="15.5" font-weight="700" fill="{c['text']}">{esc(value)}</text>
+<text x="{W - 22}" y="38" text-anchor="end" font-family="{SANS}" font-size="16" font-weight="700" fill="{acc}">↗<animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></text>
+</g><rect x=".75" y=".75" width="{W - 1.5}" height="{H - 1.5}" rx="16" fill="none" stroke="{acc}" stroke-opacity=".45"/></svg>''')
+    return "\n".join(o)
+
 # --------------------------------------------------------------------------- #
 # README dynamic sections
 # --------------------------------------------------------------------------- #
@@ -511,6 +551,8 @@ def update_readme(gh: dict, posts: list[dict]) -> None:
     rows = []
     for r in [r for r in gh["repos"] if r["name"] not in featured][:5]:
         desc = (r.get("description") or "").strip() or "—"
+        if len(desc) > 70:
+            desc = desc[:70].rsplit(" ", 1)[0].rstrip(",.;:") + "…"
         url = r.get("html_url") or f"https://github.com/{USER}/{r['name']}"
         rows.append(f"| [`{r['name']}`]({url}) | {desc} | {ago(r.get('pushed_at'))} |")
     table = "| Repo | What it is | Last push |\n|:--|:--|--:|\n" + "\n".join(rows)
@@ -532,6 +574,10 @@ def main() -> None:
     for theme in THEMES:
         write(f"hero-{theme}.svg", build_hero(theme, gh))
         write(f"toolkit-{theme}.svg", build_marquee(theme))
+        n_repos = gh["user"].get("public_repos") or len(gh["repos"]) + 1
+        write(f"btn-linkedin-{theme}.svg", build_button(theme, "linkedin", "LINKEDIN", NAME, "cyan", 0))
+        write(f"btn-medium-{theme}.svg", build_button(theme, "medium", "MEDIUM", f"@{MEDIUM_USER}", "violet", 1))
+        write(f"btn-repos-{theme}.svg", build_button(theme, "repos", "GITHUB", f"{n_repos} repositories", "pink", 2))
         for i, p in enumerate(FEATURED):
             write(f"card-{p['repo'].lower()}-{theme}.svg", build_card(theme, p, by_name.get(p["repo"]), i))
     update_readme(gh, posts)

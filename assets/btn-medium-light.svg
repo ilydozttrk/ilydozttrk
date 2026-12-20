@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" role="img" aria-label="MEDIUM: @ilydoztrk6"><title>MEDIUM: @ilydoztrk6</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1EDFF"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#7C3AED" stop-opacity="0"/><stop offset=".5" stop-color="#7C3AED" stop-opacity=".22"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+<clipPath id="f"><rect x="1" y="1" width="298" height="62" rx="16"/></clipPath></defs>
+<g clip-path="url(#f)"><rect width="300" height="64" fill="url(#g)"/>
+<rect x="-120" y="0" width="120" height="64" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-160;360" dur="5s" begin="1.2s" repeatCount="indefinite"/></rect>
+<circle cx="34" cy="32" r="22" fill="#7C3AED" fill-opacity=".12"/>
+<g transform="translate(34 32)"><ellipse cx="-6" cy="0" rx="7.5" ry="8" fill="#7C3AED"/><ellipse cx="6" cy="0" rx="3.6" ry="7.5" fill="#7C3AED"/><ellipse cx="11.5" cy="0" rx="1.4" ry="6.8" fill="#7C3AED"/></g>
+<text x="68" y="27" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.6" fill="#7C3AED">MEDIUM</text>
+<text x="68" y="47" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1E1B3A">@ilydoztrk6</text>
+<text x="278" y="38" text-anchor="end" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">↗<animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></text>
+</g><rect x=".75" y=".75" width="298.5" height="62.5" rx="16" fill="none" stroke="#7C3AED" stroke-opacity=".45"/></svg>

@@ -5,9 +5,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ilayda-%C3%B6zt%C3%BCrk-8768672a3"><img src="https://img.shields.io/badge/LinkedIn-ilayda--öztürk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0E0B1E" alt="LinkedIn"></a>
-  <a href="https://medium.com/@ilydoztrk6"><img src="https://img.shields.io/badge/Medium-@ilydoztrk6-A78BFA?style=for-the-badge&logo=medium&logoColor=white&labelColor=0E0B1E" alt="Medium"></a>
-  <a href="https://github.com/ilydozttrk?tab=repositories"><img src="https://img.shields.io/badge/Repos-explore-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0E0B1E" alt="Repositories"></a>
+  <a href="https://www.linkedin.com/in/ilayda-%C3%B6zt%C3%BCrk-8768672a3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img src="./assets/btn-linkedin-dark.svg" alt="LinkedIn: İlayda Öztürk" width="31%"></picture></a>
+  <a href="https://medium.com/@ilydoztrk6"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-medium-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-medium-light.svg"><img src="./assets/btn-medium-dark.svg" alt="Medium: @ilydoztrk6" width="31%"></picture></a>
+  <a href="https://github.com/ilydozttrk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repos-light.svg"><img src="./assets/btn-repos-dark.svg" alt="GitHub repositories" width="31%"></picture></a>
 </p>
 
 > *been in a rabbit hole for a while* — local LLMs that answer with sources, CNNs that read the fog, and static analyzers that follow untrusted input all the way to the sink.
@@ -65,11 +65,7 @@
   <img src="./assets/toolkit-dark.svg" alt="Python, JavaScript, Local LLMs, RAG, Computer Vision, Transfer Learning, FastAPI, Flask, React, SAST, Taint Analysis, Web Workers, Data Processing" width="100%">
 </picture>
 
-<table>
-  <tr>
-    <td valign="top" width="58%">
-
-### ⎇ Recently pushed
+## ⎇ Recently pushed
 
 <!-- RECENT:START -->
 | Repo | What it is | Last push |
@@ -81,8 +77,9 @@
 | [`MakineOgrenmesiProjesi`](https://github.com/ilydozttrk/MakineOgrenmesiProjesi) | — | 7mo ago |
 <!-- RECENT:END -->
 
-</td>
-    <td valign="top" width="42%">
+<table>
+  <tr>
+    <td valign="top" width="50%">
 
 ### ✎ Latest writing
 
@@ -91,6 +88,9 @@
 - [Getting Started with Microsoft Foundry Local: Running AI Models Without the Cloud](https://medium.com/@ilydoztrk6/getting-started-with-microsoft-foundry-local-running-ai-models-without-the-cloud-2932630e17ad) <sub>Jul 2026</sub>
 - [Why I’m Building an Offline RAG AI Assistant with Microsoft Foundry Local](https://medium.com/@ilydoztrk6/why-im-building-an-offline-rag-ai-assistant-with-microsoft-foundry-local-255b5018ed4a) <sub>Jul 2026</sub>
 <!-- MEDIUM:END -->
+
+</td>
+    <td valign="top" width="50%">
 
 ### ◐ Right now
 
