@@ -20,8 +20,8 @@
 <rect x="175.1" y="166" width="109" height="24" rx="12" fill="#1A1533" stroke="#22D3EE" stroke-opacity=".35"/><text x="230" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">Foundry Local</text>
 <rect x="292.2" y="166" width="96" height="24" rx="12" fill="#1A1533" stroke="#22D3EE" stroke-opacity=".35"/><text x="340" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">PDF parsing</text>
 <circle cx="33" cy="212" r="5" fill="#3572A5"/><text x="44" y="216" class="s" font-size="12" fill="#9C96B8">Python</text>
-<text x="100" y="216" class="s" font-size="12" fill="#9C96B8">★ 0</text>
-<text x="150" y="216" class="s" font-size="12" fill="#9C96B8">updated 1mo ago</text>
+<text x="100" y="216" class="s" font-size="12" fill="#9C96B8">⎇ 77 commits in 2026</text>
+<text x="250.0" y="216" class="s" font-size="12" fill="#9C96B8">updated 1mo ago</text>
 <text x="562" y="216" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#22D3EE">view repo →</text>
 </g><rect x=".75" y=".75" width="588.5" height="234.5" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
 </svg>
