@@ -70,11 +70,12 @@
 <!-- RECENT:START -->
 | Repo | What it is | Last push |
 |:--|:--|--:|
-| [`Python-and-AI-Training`](https://github.com/ilydozttrk/Python-and-AI-Training) | AI/LLM training practice tasks: Jupyter basics and Titanic EDA | 22h ago |
-| [`kutuphane-masa-takip-sistemi`](https://github.com/ilydozttrk/kutuphane-masa-takip-sistemi) | Kütüphane Masa Takip Sistemi, kütüphane ve okuma salonlarında çalışma… | 6mo ago |
-| [`Web-Workers-Big-Data-Isleme`](https://github.com/ilydozttrk/Web-Workers-Big-Data-Isleme) | High-performance web app that analyzes 100K+ rows of CSV data… | 6mo ago |
-| [`akilli-etkinlik-katilim-sistemi`](https://github.com/ilydozttrk/akilli-etkinlik-katilim-sistemi) | Akıllı Etkinlik Katılım Sistemi, modern C# ve .NET 9.0 teknolojileri… | 7mo ago |
-| [`MakineOgrenmesiProjesi`](https://github.com/ilydozttrk/MakineOgrenmesiProjesi) | — | 7mo ago |
+| [`Python-and-AI-Training`](https://github.com/ilydozttrk/Python-and-AI-Training) | AI/LLM training practice tasks: Jupyter basics and Titanic EDA | 19 Dec 2026 |
+| [`fog-visibility-estimation`](https://github.com/ilydozttrk/fog-visibility-estimation) | TÜBİTAK 2209-A: Transfer öğrenme tabanlı VGG16 ve ResNet50… | 14 Dec 2026 |
+| [`Local-RAG-Foundry`](https://github.com/ilydozttrk/Local-RAG-Foundry) | Offline Retrieval-Augmented Generation (RAG) assistant built with… | 31 Oct 2026 |
+| [`taintlens-python-sast`](https://github.com/ilydozttrk/taintlens-python-sast) | Explainable Python SAST with framework-aware taint tracking… | 28 Aug 2026 |
+| [`kutuphane-masa-takip-sistemi`](https://github.com/ilydozttrk/kutuphane-masa-takip-sistemi) | Kütüphane Masa Takip Sistemi, kütüphane ve okuma salonlarında çalışma… | 06 Jun 2026 |
+| [`Web-Workers-Big-Data-Isleme`](https://github.com/ilydozttrk/Web-Workers-Big-Data-Isleme) | High-performance web app that analyzes 100K+ rows of CSV data… | 26 May 2026 |
 <!-- RECENT:END -->
 
 <table>
@@ -112,6 +113,6 @@
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>auto-refreshed 20 Dec 2026, 13:32 UTC</sub>
+<sub>auto-refreshed 20 Dec 2026, 13:35 UTC</sub>
 <!-- UPDATED:END -->
 </p>
