@@ -71,9 +71,9 @@
 | Repo | What it is | Last push |
 |:--|:--|--:|
 | [`Python-and-AI-Training`](https://github.com/ilydozttrk/Python-and-AI-Training) | AI/LLM training practice tasks: Jupyter basics and Titanic EDA | 21h ago |
-| [`kutuphane-masa-takip-sistemi`](https://github.com/ilydozttrk/kutuphane-masa-takip-sistemi) | Kütüphane Masa Takip Sistemi, kütüphane ve okuma salonlarında çalışma masalarının kullanım durumunu dijital olarak takip etmek amacıyla geliştirilmiş bir yazılım projesidir. | 6mo ago |
-| [`Web-Workers-Big-Data-Isleme`](https://github.com/ilydozttrk/Web-Workers-Big-Data-Isleme) | High-performance web app that analyzes 100K+ rows of CSV data directly in the browser using Web Workers without freezing the UI. Built with Vanilla JS & Chart.js. | 6mo ago |
-| [`akilli-etkinlik-katilim-sistemi`](https://github.com/ilydozttrk/akilli-etkinlik-katilim-sistemi) | Akıllı Etkinlik Katılım Sistemi, modern C# ve .NET 9.0 teknolojileri kullanılarak geliştirilmiş konsol tabanlı bir etkinlik yönetim uygulamasıdır. | 7mo ago |
+| [`kutuphane-masa-takip-sistemi`](https://github.com/ilydozttrk/kutuphane-masa-takip-sistemi) | Kütüphane Masa Takip Sistemi, kütüphane ve okuma salonlarında çalışma… | 6mo ago |
+| [`Web-Workers-Big-Data-Isleme`](https://github.com/ilydozttrk/Web-Workers-Big-Data-Isleme) | High-performance web app that analyzes 100K+ rows of CSV data… | 6mo ago |
+| [`akilli-etkinlik-katilim-sistemi`](https://github.com/ilydozttrk/akilli-etkinlik-katilim-sistemi) | Akıllı Etkinlik Katılım Sistemi, modern C# ve .NET 9.0 teknolojileri… | 7mo ago |
 | [`MakineOgrenmesiProjesi`](https://github.com/ilydozttrk/MakineOgrenmesiProjesi) | — | 7mo ago |
 <!-- RECENT:END -->
 
@@ -112,6 +112,6 @@
 
 <p align="center">
 <!-- UPDATED:START -->
-<sub>auto-refreshed 20 Dec 2026, 12:46 UTC</sub>
+<sub>auto-refreshed 20 Dec 2026, 12:54 UTC</sub>
 <!-- UPDATED:END -->
 </p>
