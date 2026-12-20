@@ -4,7 +4,8 @@
 Runs daily from .github/workflows/refresh-profile.yml. Standard library only.
 
 Live data (when the network allows it):
-  * GitHub REST API  -> repos, stars, languages, last push, follower count
+  * GitHub REST API  -> repos, languages, last push
+  * GitHub GraphQL   -> this year's contributions (total and commits per repo)
   * Medium RSS feed  -> latest posts
 Anything that cannot be fetched falls back to the static data below, so the
 build never fails just because an API is down.
@@ -165,7 +166,45 @@ def load_github() -> dict:
     repos.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
     raw_user = fetch(f"https://api.github.com/users/{USER}") if live else None
     user = json.loads(raw_user) if raw_user else {}
-    return {"repos": repos, "user": user, "live": live, "commits": count_commits()}
+    contrib = load_contributions()
+    if contrib:
+        for r in repos:
+            r["_year_commits"] = contrib["by_repo"].get(r["name"], 0)
+    return {"repos": repos, "user": user, "live": live, "commits": count_commits(), "contrib": contrib}
+
+
+def load_contributions() -> dict | None:
+    """This year's numbers, as on the profile's "N contributions in YEAR" calendar.
+
+    Uses the GraphQL contributionsCollection: the calendar total plus commit
+    contributions per repository. Needs a token (the Actions GITHUB_TOKEN works).
+    """
+    if not TOKEN:
+        return None
+    start = datetime(NOW.year, 1, 1, tzinfo=timezone.utc)
+    query = """query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){
+      contributionsCollection(from:$from,to:$to){
+        contributionCalendar{totalContributions}
+        commitContributionsByRepository(maxRepositories:100){
+          repository{name owner{login}} contributions{totalCount}}}}}"""
+    body = json.dumps({"query": query, "variables": {
+        "login": USER, "from": start.isoformat(), "to": NOW.isoformat()}}).encode()
+    req = urllib.request.Request("https://api.github.com/graphql", data=body, headers={
+        "Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json",
+        "User-Agent": "profile-readme-builder"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            cc = json.loads(r.read())["data"]["user"]["contributionsCollection"]
+    except Exception as exc:  # noqa: BLE001
+        print(f"warn: graphql contributions: {exc}", file=sys.stderr)
+        return None
+    by_repo = {}
+    for item in cc["commitContributionsByRepository"]:
+        repo = item["repository"]
+        if repo["owner"]["login"].lower() == USER.lower():
+            by_repo[repo["name"]] = item["contributions"]["totalCount"]
+    return {"total": cc["contributionCalendar"]["totalContributions"], "by_repo": by_repo,
+            "year": NOW.year}
 
 
 def count_commits() -> int | None:
@@ -339,13 +378,17 @@ def build_hero(theme: str, gh: dict) -> str:
              f'<text x="100" y="56" font-size="10.5" letter-spacing="1.4" fill="{c["muted"]}">RABBIT_HOLE.ASCII</text></g>')
     o.append(f'<text x="420" y="56" text-anchor="end" class="mono" font-size="10" fill="{c["faint"]}">depth: ∞</text>')
     commits = gh.get("commits")
-    stats = [("REPOS", str(n_repos)), ("LAST PUSH", ago(latest.get("pushed_at"))),
-             ("COMMITS", f"{commits:,}" if commits is not None else "—")]
+    contrib = gh.get("contrib")
+    if contrib:
+        third = ("CONTRIBUTIONS", f'{contrib["total"]:,}<tspan font-size="11" font-weight="600" fill="{c["faint"]}"> in {contrib["year"]}</tspan>')
+    else:
+        third = ("COMMITS", f"{commits:,}" if commits is not None else "—")
+    stats = [("REPOS", str(n_repos)), ("LAST PUSH", ago(latest.get("pushed_at"))), third]
     sx = 50
     for i, (k, v) in enumerate(stats):
         x = sx + i * 130
         o.append(f'<text x="{x}" y="{H - 66}" class="lbl">{k}</text>'
-                 f'<text x="{x}" y="{H - 42}" class="num">{esc(v)}</text>')
+                 f'<text x="{x}" y="{H - 42}" class="num">{v if "<tspan" in v else esc(v)}</text>')
     o.append(f'<line x1="50" y1="{H - 92}" x2="418" y2="{H - 92}" stroke="{c["stroke"]}" stroke-opacity="{c["stroke_op"]}"/>')
 
     # ---- Right column: greeting + rotating role
@@ -458,17 +501,19 @@ def build_card(theme: str, p: dict, repo: dict | None, idx: int) -> str:
         o.append(f'<rect x="{x}" y="166" width="{w:.0f}" height="24" rx="12" fill="{c["pill"]}" stroke="{acc}" stroke-opacity=".35"/>'
                  f'<text x="{x + w / 2:.0f}" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="{c["text"]}">{esc(tag)}</text>')
         x += w + 8
-    # footer: language · stars · updated
+    # footer: language · commits this year · updated
     lang = (repo or {}).get("language")
-    stars = (repo or {}).get("stargazers_count", 0)
+    year_commits = (repo or {}).get("_year_commits")
     pushed = ago((repo or {}).get("pushed_at"))
     fx = 28
     foot = []
     if lang:
         foot.append(f'<circle cx="{fx + 5}" cy="{H - 24}" r="5" fill="{LANG_COLORS.get(lang, acc)}"/><text x="{fx + 16}" y="{H - 20}" class="s" font-size="12" fill="{c["muted"]}">{esc(lang)}</text>')
         fx += 30 + len(lang) * 7
-    foot.append(f'<text x="{fx}" y="{H - 20}" class="s" font-size="12" fill="{c["muted"]}">★ {stars}</text>')
-    fx += 50
+    if year_commits is not None:
+        label = f"⎇ {year_commits} commit{'' if year_commits == 1 else 's'} in {NOW.year}"
+        foot.append(f'<text x="{fx}" y="{H - 20}" class="s" font-size="12" fill="{c["muted"]}">{label}</text>')
+        fx += len(label) * 6.6 + 18
     foot.append(f'<text x="{fx}" y="{H - 20}" class="s" font-size="12" fill="{c["muted"]}">updated {pushed}</text>')
     o.extend(foot)
     o.append(f'<text x="{W - 28}" y="{H - 20}" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="{acc}">view repo →</text>')
