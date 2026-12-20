@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 236" width="590" height="236" role="img" aria-label="TaintLens: Explainable Python SAST: AST rules plus source-to-sink taint tracing. v1.0.0, 558 tests passing, 94.7% coverage."><title>TaintLens: Explainable Python SAST: AST rules plus source-to-sink taint tracing. v1.0.0, 558 tests passing, 94.7% coverage.</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E0B1E"/><stop offset="1" stop-color="#100C24"/></linearGradient>
+<radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#F472B6" stop-opacity=".22"/><stop offset=".6" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F472B6" stop-opacity="0"/><stop offset=".5" stop-color="#F472B6"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></linearGradient>
+<clipPath id="f"><rect x="1" y="1" width="588" height="234" rx="20"/></clipPath>
+<style>.s{font-family:Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif} .m{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
+</defs>
+<g clip-path="url(#f)">
+<rect width="590" height="236" fill="url(#g)"/>
+<rect width="590" height="236" fill="url(#r)"><animate attributeName="opacity" values=".6;1;.6" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="-200" y="0" width="200" height="2" fill="url(#line)"><animate attributeName="x" values="-200;590" dur="4.5s" begin="0.9s" repeatCount="indefinite"/></rect>
+<g transform="translate(528 58)"><circle r="26" fill="none" stroke="#F472B6" stroke-opacity=".35" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="16s" repeatCount="indefinite"/></circle><circle r="3" fill="#F472B6" transform="translate(26 0)"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="6s" repeatCount="indefinite" additive="sum"/></circle><text y="9" text-anchor="middle" class="s" font-size="26" fill="#F472B6">◎</text></g>
+<text x="28" y="44" class="m" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#F472B6">APPSEC / SAST</text>
+<text x="28" y="78" class="s" font-size="25" font-weight="800" letter-spacing="-.5" fill="#F5F3FF">TaintLens</text>
+<text x="28" y="108" class="s" font-size="13.5" fill="#9C96B8">Explainable Python SAST: AST rules plus source-to-sink taint</text>
+<text x="28" y="128" class="s" font-size="13.5" fill="#9C96B8">tracing. v1.0.0, 558 tests passing, 94.7% coverage.</text>
+<rect x="28" y="166" width="89" height="24" rx="12" fill="#1A1533" stroke="#F472B6" stroke-opacity=".35"/><text x="72" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">Python AST</text>
+<rect x="125.0" y="166" width="116" height="24" rx="12" fill="#1A1533" stroke="#F472B6" stroke-opacity=".35"/><text x="183" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">Taint analysis</text>
+<rect x="248.8" y="166" width="35" height="24" rx="12" fill="#1A1533" stroke="#F472B6" stroke-opacity=".35"/><text x="266" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">CI</text>
+<rect x="292.2" y="166" width="76" height="24" rx="12" fill="#1A1533" stroke="#F472B6" stroke-opacity=".35"/><text x="330" y="182" text-anchor="middle" class="s" font-size="11.5" font-weight="600" fill="#F5F3FF">Security</text>
+<text x="28" y="216" class="s" font-size="12" fill="#9C96B8">★ 0</text>
+<text x="78" y="216" class="s" font-size="12" fill="#9C96B8">updated 3mo ago</text>
+<text x="562" y="216" text-anchor="end" class="m" font-size="11.5" font-weight="700" fill="#F472B6">view repo →</text>
+</g><rect x=".75" y=".75" width="588.5" height="234.5" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+</svg>
